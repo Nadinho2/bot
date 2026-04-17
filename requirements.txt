@@ -1,0 +1,8 @@
+ccxt
+pandas
+python-dotenv
+loguru
+pydantic
+pytz
+fastapi
+uvicorn
