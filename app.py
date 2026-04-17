@@ -15,7 +15,7 @@ from risk_manager import RiskManager
 app = FastAPI(title="Trading Bot App", version="1.0.0")
 
 # Keep log file behavior consistent with CLI mode.
-logger.add("logs/bot.log", rotation="500 MB", level="INFO")
+logger.add("/tmp/bot.log", rotation="500 MB", level="INFO", enqueue=True)
 
 live_state = {
     "running": False,
